@@ -3,12 +3,12 @@
     <channel>
         <title>VoltGuard</title>
         <item>
-            <title>0.1.10</title>
-            <pubDate>Thu, 17 Sep 2026 11:17:57 +0000</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+            <title>0.1.11</title>
+            <pubDate>Sat, 19 Dec 2026 03:56:30 +0000</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/DevWizardHQ/VoltGuard/releases/latest/download/VoltGuard.zip" length="3014719" type="application/octet-stream" sparkle:edSignature="mECXeP1/7g7Q5znkUnCknsmrH9yTcrBiuNHe3Ar2MlL9HdQHMc1w87D6OLH+p0fSnBMkHptAxwPEu9a7aNEGDQ=="/>
+            <enclosure url="https://github.com/DevWizardHQ/VoltGuard/releases/latest/download/VoltGuard.zip" length="3025102" type="application/octet-stream" sparkle:edSignature="EDE20Gdg3mxk6LRe0YdyHtV8iKJy+kqopkLHsDTqtWKqI4T9KwtjB1wuG5ygZ1wTQtV0tr+wTXqDRBVkEIcmCw=="/>
         </item>
     </channel>
 </rss>
